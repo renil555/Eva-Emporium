@@ -367,25 +367,33 @@ window.addEventListener('load', () => {
 // =========================
 // CUSTOM CURSOR
 // =========================
-const cursorDot = document.querySelector('.cursor-dot');
-const cursorTrail = document.querySelector('.cursor-trail');
 
-let mouseX = 0, mouseY = 0;
-let trailX = 0, trailY = 0;
+// Only initialize custom cursor on desktop devices with mouse support
+if (window.innerWidth > 1024 && matchMedia('(hover: hover)').matches) {
+    const cursorDot = document.querySelector('.cursor-dot');
+    const cursorTrail = document.querySelector('.cursor-trail');
 
-document.addEventListener('mousemove', e => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-    if (cursorDot) cursorDot.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
-});
+    let mouseX = 0, mouseY = 0;
+    let trailX = 0, trailY = 0;
 
-function animate() {
-    trailX += (mouseX - trailX) * 0.2;
-    trailY += (mouseY - trailY) * 0.2;
-    if (cursorTrail) cursorTrail.style.transform = `translate(${trailX}px, ${trailY}px)`;
-    requestAnimationFrame(animate);
+    document.addEventListener('mousemove', e => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        if (cursorDot) cursorDot.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
+    });
+
+    function animate() {
+        trailX += (mouseX - trailX) * 0.2;
+        trailY += (mouseY - trailY) * 0.2;
+        if (cursorTrail) cursorTrail.style.transform = `translate(${trailX}px, ${trailY}px)`;
+        requestAnimationFrame(animate);
+    }
+    animate();
 }
-animate();
+
+// =========================
+// CONTACT FORM SUBMISSION
+// =========================
 
 const form = document.querySelector('.contact-form');
 form.addEventListener('submit', async (e) => {
