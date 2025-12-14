@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Products - EVA EMPORIUM</title>
+
+    <!-- Favicons -->
+    <link rel="icon" href="assets/img/E/OtherVariation.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/E/OtherVariation.png">
+
+    <!-- Vendor CSS -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Main stylesheet -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-logo">
+            <img src="assets/img/eva/Primary3.png" alt="Logo">
+        </div>
+    </div>
+
+    <header></header>
+
+    <main id="main" role="main">
+        <!-- Hero Section with Video -->
+        <section class="product-hero" id="product-hero" aria-label="Products Hero">
+            <!-- Loading State -->
+            <div class="video-loader" id="videoLoader">
+                <div class="spinner"></div>
+            </div>
+
+            <!-- Video Background -->
+            <video class="hero-video" autoplay muted loop playsinline preload="auto"
+                poster="assets/images/spice-poster.jpg"
+                onloadeddata="document.getElementById('videoLoader').style.display='none'">
+                <source src="assets/video/spice.webm" type="video/webm">
+                <source src="assets/video/spice.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+
+            <!-- Overlay -->
+            <div class="hero-overlay"></div>
+
+            <!-- Hero Content -->
+            <div class="product-hero-content">
+                <h1 data-aos="fade-up" data-aos-delay="100">Spice Up Your Life</h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Discover Authentic Flavours</p>
+
+                <!-- Search Bar -->
+                <div class="search-wrapper" data-aos="fade-up" data-aos-delay="300">
+                    <input type="text" id="productSearch" class="search-input" placeholder="SEARCH"
+                        aria-label="Search products">
+                    <i class="bi bi-search search-icon"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Filter Section -->
+        <section class="category-filter" id="categoryFilter" aria-label="Product Categories">
+            <div class="filter-tabs">
+
+                <button class="filter-btn active" data-category="all" data-count="14">
+                    <i class="bi bi-grid-3x3-gap-fill"></i>
+                    <span>ALL</span>
+                    <span class="product-count">14</span>
+                </button>
+
+                <button class="filter-btn" data-category="spices" data-count="4">
+                    <i class="bi bi-flower3"></i>
+                    <span>SPICES</span>
+                    <span class="product-count">4</span>
+                </button>
+
+                <button class="filter-btn" data-category="powders" data-count="10">
+                    <i class="bi bi-droplet-fill"></i>
+                    <span>POWDERS</span>
+                    <span class="product-count">10</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-grid" id="productsGrid" aria-label="Our Products">
+            <!-- Product 1 - Chilli Powder -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-image">
+                    <img src="/assets/img/products/chi.png" alt="Chilli Powder Package">
+                </div>
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Fire of Flavor</h2>
+                    <h3 class="product-name yellow">Chilli Powder</h3>
+                    <p class="product-description">
+                        Finely ground chilli delivering natural heat and bold flavor.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 2 - Turmeric Powder -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="200">
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Golden Touch</h2>
+                    <h3 class="product-name yellow">Turmeric Powder</h3>
+                    <p class="product-description">
+                        Bright and aromatic powder with rich color and earthy taste.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/turmeric1.png" alt="Turmeric Powder Package">
+                </div>
+            </article>
+
+            <!-- Product 3 - Black Pepper -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-image">
+                    <img src="/assets/img/products/black-pepper.png" alt="Black Pepper Powder Package">
+                </div>
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Bold Kick</h2>
+                    <h3 class="product-name yellow">Black Pepper Powder</h3>
+                    <p class="product-description">
+                        Fine black pepper with rich aroma and bold pungency.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 4 - Cardamom -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="400">
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Sweet Aroma</h2>
+                    <h3 class="product-name yellow">Cardamom Powder</h3>
+                    <p class="product-description">
+                        Pure cardamom bringing gentle sweetness and exotic fragrance.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/cardamom.png" alt="Cardamom Powder Package">
+                </div>
+            </article>
+
+            <!-- Product 5 - Coriander Powder -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-image">
+                    <img src="/assets/img/products/coriander.png" alt="Coriander Powder Package">
+                </div>
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Flavor Foundation</h2>
+                    <h3 class="product-name yellow">Coriander Powder</h3>
+                    <p class="product-description">
+                        Finely ground coriander with subtle aroma and clean taste.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 6 - Cumin Powder -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="600">
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Warm Essence</h2>
+                    <h3 class="product-name yellow">Cumin Powder</h3>
+                    <p class="product-description">
+                        Earthy and warm cumin with distinctive aroma and depth.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/cumin.png" alt="Cumin Package">
+                </div>
+            </article>
+
+            <!-- Product 7 - Chicken Masala -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-image">
+                    <img src="/assets/img/products/chicken-masala.png" alt="Chicken Masala Package">
+                </div>
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Perfect Blend</h2>
+                    <h3 class="product-name yellow">Chicken Masala</h3>
+                    <p class="product-description">
+                        Expertly crafted blend with full-bodied flavor for authentic dishes.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 8 - Meat Masala -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Royal Blend</h2>
+                    <h3 class="product-name yellow">Meat Masala Powder</h3>
+                    <p class="product-description">
+                        Premium spice blend for traditional richness and bold taste.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/meat.png" alt="Meat Masala Package">
+                </div>
+            </article>
+
+            <!-- Product 9 - Kashmiri Chilli -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-image">
+                    <img src="/assets/img/products/kashmiri-chilli.png" alt="Kashmiri Chilli Package">
+                </div>
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Vibrant Heat</h2>
+                    <h3 class="product-name yellow">Kashmiri Chilli Powder</h3>
+                    <p class="product-description">
+                        Mild heat with brilliant red color and authentic flavor.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 10 - Garam Masala -->
+            <article class="product-card" data-category="powders" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Aromatic Blend</h2>
+                    <h3 class="product-name yellow">Garam Masala</h3>
+                    <p class="product-description">
+                        Classic spice blend with warm, complex flavors and aroma.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/garam-masala.png" alt="Garam Masala Package">
+                </div>
+            </article>
+
+            <!-- Product 11 -  Clove -->
+            <article class="product-card" data-category="spices" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-image">
+                    <img src="/assets/img/products/clove.jpg" alt="Kashmiri Chilli Package">
+                </div>
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Vibrant Heat</h2>
+                    <h3 class="product-name yellow">Clove</h3>
+                    <p class="product-description">
+                        Mild heat with brilliant red color and authentic flavor.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 12 - Bay Leaves -->
+            <article class="product-card" data-category="spices" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Aromatic Blend</h2>
+                    <h3 class="product-name yellow">Bay Leaves</h3>
+                    <p class="product-description">
+                        Classic spice blend with warm, complex flavors and aroma.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/bay-leaves.jpg" alt="Garam Masala Package">
+                </div>
+            </article>
+
+            <!-- Product 13 -  Clove -->
+            <article class="product-card" data-category="spices" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-image">
+                    <img src="/assets/img/products/carda.jpg" alt="Kashmiri Chilli Package">
+                </div>
+                <div class="product-info product-info-dark">
+                    <h2 class="product-title">The Vibrant Heat</h2>
+                    <h3 class="product-name yellow">Cardamom</h3>
+                    <p class="product-description">
+                        Mild heat with brilliant red color and authentic flavor.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Product 14 - Bay Leaves -->
+            <article class="product-card" data-category="spices" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-info product-info-red">
+                    <h2 class="product-title">The Aromatic Blend</h2>
+                    <h3 class="product-name yellow">Star Anise</h3>
+                    <p class="product-description">
+                        Classic spice blend with warm, complex flavors and aroma.
+                    </p>
+                </div>
+                <div class="product-image">
+                    <img src="/assets/img/products/star.jpg" alt="Garam Masala Package">
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer></footer>
+
+    <!-- Custom cursor elements -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-trail"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="assets/js/script.js" defer></script>
+</body>
+
+</html>
